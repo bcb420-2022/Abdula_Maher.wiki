@@ -1,3 +1,3 @@
-Welcome to the Abdula_Maher wiki!
+Hi, and welcome to my Wiki! My name is Abdula Maher and I'm a 4th year Pathobiology specialist. I can be reached at abdula.maher@mail.utoronto.ca.
 
-A place to put all my journal entries.
+**Journal Entries**
