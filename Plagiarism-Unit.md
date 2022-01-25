@@ -28,3 +28,4 @@ Reference this page while completing future journal entries.
 Steipe, B. (2015, January 15). BCB420 - Computational System Biology. Chapter 5 Plagiarism and academic integrity. Retrieved January 25, 2022, from https://bcb420-2022.github.io/General_course_prep/plagiarism.html 
 
 ### Media
+N/A
