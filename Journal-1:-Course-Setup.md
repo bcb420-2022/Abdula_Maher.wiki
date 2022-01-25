@@ -1,3 +1,1 @@
-[[Template]]
-
 [[Plagiarism Unit]]
