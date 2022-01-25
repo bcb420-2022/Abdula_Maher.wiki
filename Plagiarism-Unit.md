@@ -3,6 +3,7 @@ To understand the rationale for proper attribution and be aware of resources tha
 
 ### Estimated duration
 Estimated: 1 hour
+
 Actual time: 35 minutes
 
 ### Documentation
