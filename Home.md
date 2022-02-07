@@ -5,6 +5,6 @@ Hi, and welcome to my Wiki! My name is Abdula Maher and I'm a 4th year Pathobiol
 ## Journal Entries
 **[[Journal 1: Course Setup]]**
 
-**[[Journal 2: R Review]]**
+**[[Journal 2: Assignment 1]]**
 
 **[[Insights]]**
