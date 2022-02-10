@@ -8,3 +8,5 @@ Hi, and welcome to my Wiki! My name is Abdula Maher and I'm a 4th year Pathobiol
 **[[Journal 2: Assignment 1]]**
 
 **[[Insights]]**
+
+ {{cc-by-4.0}}
