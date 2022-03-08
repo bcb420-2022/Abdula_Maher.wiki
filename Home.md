@@ -11,6 +11,6 @@ Hi, and welcome to my Wiki! My name is Abdula Maher and I'm a 4th year Pathobiol
 
 **[[2.1:  Annotation Source Homework Assignment]]**
 
-**[2.2: GProfiler Homework Assignment]]**
+**[[2.2: GProfiler Homework Assignment]]**
 
 **[[Insights]]**
