@@ -7,12 +7,12 @@ Hi, and welcome to my Wiki! My name is Abdula Maher and I'm a 4th year Pathobiol
 
 **[[1.1:  Finding Expression Data]]**
 
-**[[1.2:  Assignment 1 Workflow]]**
-
 **[[2.1:  Annotation Source Homework Assignment]]**
 
 **[[2.2: GProfiler Homework Assignment]]**
 
 **[[3.1 Assignment 2 Workflow]]**
+
+**[[4.1 Assignment 3 Workflow]]**
 
 **[[Insights]]**
